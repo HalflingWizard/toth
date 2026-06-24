@@ -1,0 +1,4 @@
+interface:
+  display_name: "Toth"
+  short_description: "Academic paper summaries in plain English"
+  default_prompt: "Use $toth to summarize this academic paper section by section in plain English."
